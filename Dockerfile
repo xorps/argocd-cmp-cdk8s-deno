@@ -1,7 +1,7 @@
 # SPDX-FileCopyrightText: 2026 The argocd-cmp-cdk8s-deno Authors
 # SPDX-License-Identifier: Apache-2.0 OR MIT
 
-FROM denoland/deno:debian-2.9.7@sha256:fa335acdf6b72106eda2cb6a8cb5f4187e7630e357467489db4b2e7352d5e432
+FROM denoland/deno:debian-2.9.9@sha256:e67caa938875cd44bfa65eb1eca61b5a3f8468da63180d0bdbec293523af3458
 
 LABEL org.opencontainers.image.source=https://github.com/xorps/argocd-cmp-cdk8s-deno \
       org.opencontainers.image.licenses="Apache-2.0 OR MIT"
